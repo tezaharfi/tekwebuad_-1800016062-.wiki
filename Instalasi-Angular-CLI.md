@@ -1,8 +1,10 @@
+![Uploading image.png…]()
+
 * Angular-CLI merupakan generator untuk project Angular 2 dan 4 (serta versi diatasnya), dengan menggunakan bantuan Angular-CLI ini kita tidak perlu lagi setup banyak kebutuhan dasar seperti susunan folder, cara run, cara build dan lain-lain. Kesemuanya itu telah ada perintahnya (command) melalui Angular-CLI. Seperti halnya Ember.js yang mempunyai Ember-CLI, Vuejs dengan Vue-CLI dan React dengan create-react-app maka seperti itu pula fungsi Angular-CLI bagi Angular.
 
 1. Buatlah project dengan nama "halamamn-utama/html. 
 hasil : 
 ![Uploading 2.JPG…]()
 
-2. langkah
+2. langkah-langkah pengerjaan Instalasi Angular
 
