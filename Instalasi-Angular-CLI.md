@@ -17,4 +17,5 @@ hasil :
 - Untuk melihat folder dengan perintah cd tekweb1800016062, kemudian ketik perintah ng serve.
 ![4](https://user-images.githubusercontent.com/62320683/77815835-a7544080-70f0-11ea-9365-7ea51de44e94.JPG)
 - Setelah semuanya selesai semua, selanjutnya kita membuka Browser dengan menulis http://localhost:4200/
-![a](https://user-images.githubusercontent.com/62320683/77815849-c357e200-70f0-11ea-9591-62d4d4390ceb.JPG)
+![5](https://user-images.githubusercontent.com/62320683/77815870-e4203780-70f0-11ea-85e8-2d62974ff4b5.JPG)
+
